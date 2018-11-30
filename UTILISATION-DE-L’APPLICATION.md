@@ -1,4 +1,3 @@
-# UTILISATION DE L’APPLICATION
 ## Description de l’application
 	Cette application permet de gérer des « choses à faire ». Que ce soit pour mener à bien un projet ou bien pour gérer les tâches de la vie quotidienne, cette application vous permettra de lister vos idées ou vos actions. Cette liste pourra être mise à jour au fur et à mesure de l’avancée de votre projet en signalant les tâches réalisées et en visualisant ainsi le reste des tâches non encore faites.
 
