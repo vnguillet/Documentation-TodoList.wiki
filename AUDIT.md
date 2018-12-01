@@ -9,6 +9,7 @@ Non seulement l’affichage de la page à la connexion est un peu long mais en p
 En fait le site utilise beaucoup de petites images, ce qui entraîne le chargement de plusieurs fichiers et retarde ainsi l’affichage final de la page.
 
 **Une solution :** utiliser un seul fichier image regroupant toutes les petites images utilisées et se servir du CSS pour afficher la partie de l’image nécessaire en fonction de l’élément HTML affiché.
+
 Il est possible également de réduire tous les allers-retours d'appel au serveur en concaténant les fichiers JS et CSS, en utilisant les fichiers mis en cache chez le client.
 
 Il y a également beaucoup de liens avec des API (publicité, réseaux sociaux).
