@@ -39,5 +39,13 @@ L’utilisation d’une librairie comme JQUERY est également en cause dans le c
 Le principal reproche que l’on peut faire à ce site est qu’il n’est pas **responsive **et donc très difficilement lisible sur mobile.
 Cependant le lien « Mobile » en bas de l’écran résout ce problème puisqu’il annonce une version **Application mobile** mais seulement pour système d'exploitation **IOS**.
 
-# Que retenir pour notre projet?
+# Quels enseignements retenir pour notre projet?
+* Notre projet sera beaucoup moins impacté par le manque de performance du fait de l’absence d’image ou de lien avec une API. Nous devrons juste  penser à concaténer les fichiers CSS et JS pour gagner en rapidité de lecture du script.
+
+* Pour ce qui est de l’accessibilité, seul le manque de contraste pourrait nous porter préjudice. Il sera donc nécessaire de modifier certaine couleur de fond.
+
+* Notre code étant écrit en JS, nous n’avons pas de risque de sécurité dû à l’utilisation d’une librairie. Et si nous le souhaitons nous pouvons nous procurer un certificat HTTPS pour rendre notre site complètement sécurisé une fois en ligne.
+
+* Notre projet de TodoList est responsive : l’affichage s’adapte en fonction de la taille de l’écran.
+
 
